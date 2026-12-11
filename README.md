@@ -41,10 +41,10 @@ Self-hosted distributed Linux infrastructure engineered for resilient multi-prot
 - **Multi-Hop & Smart Hybrid Routing:** Cascaded exit topologies across **15+ countries** (EU, US, CA, BR, SG, JP, AU, NZ, NO, NL, RO, CH, DE, IT) chaining **Proton**, **Psiphon**, **Cloudflare WARP / AmneziaWG**, **IPv6 proxies**, **WireGuard**, **sing-box**, and **Xray** over `SSH Reverse Tunnels` — with split IPv6/WARP rules to avoid captchas and latency spikes.
 - **SNI Edge & Self-Healing Ops:** Unified `:443` / `:2053` entry via **Nginx Stream (`ssl_preread`)** and **Caddy** with TLS termination and fallback decoys; **Docker Compose**, **PostgreSQL**, **Redis/Valkey**, `systemd` watchdogs (tunnel, WARP, memory), automatic log rotation/cleanup, and rotated `pg_dump` backups.
 
-### [Dubrava39](https://dubrava39.ru) — Woodworking Workshop Website
+### [Dubrava39](https://dubrava39.ru) ([GitHub](https://github.com/ArtemTunnel/dubrava39)) — Woodworking Workshop Website
 Commercial website (`HTML5`, `CSS3`, `JavaScript`, `Three.js`, `PHP`) featuring a procedural 3D oak bowl model (WebGL, 60 FPS cap), mobile-safe Lightbox gallery, anti-spam contact form, and Schema.org SEO.
 
-### Death Road to Canada — Localization Bugfix (`DRTC_RU_048_FIXED`)
+### [Death Road to Canada — Localization Bugfix (`DRTC_RU_048_FIXED`)](https://github.com/ArtemTunnel/drtc-ru-fix)
 Community bugfix patch built on top of the original Russian fan translation by [Robin-bobin228/DeathRoadToCanada_RUSIFICATOR](https://github.com/Robin-bobin228/DeathRoadToCanada_RUSIFICATOR) and the `dr2c_utf8` wrapper.
 - **Fixed:** Menu button crash (`START` / `UNLOCKS`), infinite road trip loop bug, and save-directory initialization (`DR2C_UTF8`).
 
@@ -101,10 +101,10 @@ Community bugfix patch built on top of the original Russian fan translation by [
 - **Многоступенчатые каскады и Smart Hybrid Routing:** маршрутизация через **15+ стран** (EU, US, CA, BR, SG, JP, AU, NZ, NO, NL, RO, CH, DE, IT) со связками **Proton**, **Psiphon**, **Cloudflare WARP / AmneziaWG**, **IPv6-прокси**, **WireGuard**, **sing-box** и **Xray** поверх `SSH Reverse Tunnels`, включая split-маршруты (нативный IPv6 / WARP) для стабильности и отсутствия капч.
 - **SNI Edge и самовосстановление:** единая точка входа (`:443` / `:2053`) на **Nginx Stream (`ssl_preread`)** и **Caddy** с TLS-терминацией и fallback-заглушками; **Docker Compose**, **PostgreSQL**, **Redis/Valkey**, `systemd` watchdog-таймеры (туннели, WARP, память), автоочистка и ротация логов, автоматические бэкапы `pg_dump`.
 
-### [Dubrava39](https://dubrava39.ru) — сайт столярной мастерской
+### [Dubrava39](https://dubrava39.ru) ([GitHub](https://github.com/ArtemTunnel/dubrava39)) — сайт столярной мастерской
 Коммерческий сайт (`HTML5`, `CSS3`, `JavaScript`, `Three.js`, `PHP`): интерактивная 3D-модель на WebGL (оптимизация до 60 FPS), мобильный Lightbox, форма обратной связи с защитой от спама и Schema.org SEO.
 
-### Death Road to Canada — фикс русификатора (`DRTC_RU_048_FIXED`)
+### [Death Road to Canada — фикс русификатора (`DRTC_RU_048_FIXED`)](https://github.com/ArtemTunnel/drtc-ru-fix)
 Исправление багов поверх оригинального фанатского перевода от [Robin-bobin228/DeathRoadToCanada_RUSIFICATOR](https://github.com/Robin-bobin228/DeathRoadToCanada_RUSIFICATOR) и обёртки `dr2c_utf8`.
 - **Исправлено:** вылет при нажатии кнопок меню (`START` / `UNLOCKS`), баг «бесконечной поездки» и работа папки сохранений (`DR2C_UTF8`).
 
